@@ -1,4 +1,4 @@
-![MindGate by PBSIX for Android. Protect your attention. Reclaim your time.](mindgate.png)
+![MindGate by PBSIX for Android. Protect your attention. Reclaim your time.](docs/mindgate.png)
 
 <p align="center">
   <a href="https://bbhattrix.github.io/mindgate-web/MindGate-0.4.4.apk"><strong>Download MindGate for Android</strong></a> · Android 11 or newer · <a href="#permissions">Permissions</a>
@@ -7,9 +7,9 @@
 MindGate helps you notice where your time goes and decide when to put your phone aside. Set a limit for the app you open without thinking, or give yourself 25 uninterrupted minutes to read, study or finish a task.
 
 <p align="center">
-  <img src="home.png" width="31%" alt="Home showing screen time, time left and most used apps">
-  <img src="block.png" width="31%" alt="Block showing app limits, timed blocks and Content Guard">
-  <img src="focus.png" width="31%" alt="Focus with a 25-minute session selected">
+  <img src="docs/home.png" width="31%" alt="Home showing screen time, time left and most used apps">
+  <img src="docs/block.png" width="31%" alt="Block showing app limits, timed blocks and Content Guard">
+  <img src="docs/focus.png" width="31%" alt="Focus with a 25-minute session selected">
 </p>
 
 <p align="center"><em>Home · Block · Focus &nbsp; — &nbsp; Sample activity shown</em></p>
